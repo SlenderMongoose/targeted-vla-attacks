@@ -1,0 +1,41 @@
+# Editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# System
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Secrets
+.env
+
+# Data, checkpoints and outputs
+/datasets/
+/save/
+/outputs/
+/logs/
+wandb/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.zstd
+
+# Local leftovers
+*.log
+*.tmp
+*.bak
+*.zip
